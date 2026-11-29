@@ -5,13 +5,13 @@ Subject: [PATCH 1/2] Use default font instead of OPlus specific ones
 
 Signed-off-by: RobertGarciaa <chae0218@naver.com>
 ---
- smali/ia/y3.smali | 295 +-----------------------------------------------------
+ smali/ka/z3.smali | 295 +-----------------------------------------------------
  1 file changed, 3 insertions(+), 292 deletions(-)
 
-diff --git a/smali/ia/y3.smali b/smali/ia/y3.smali
-index fd13140..49d8f2a 100644
---- a/smali/ia/y3.smali
-+++ b/smali/ia/y3.smali
+diff --git a/smali/ka/z3.smali b/smali/ka/z3.smali
+index 1cc1dfd..269ceee 100644
+--- a/smali/ka/z3.smali
++++ b/smali/ka/z3.smali
 @@ -269,300 +269,11 @@
  .end method
 
@@ -19,7 +19,7 @@ index fd13140..49d8f2a 100644
 -    .locals 6
 -
 -    .line 1
--    sget-object v0, Lia/o0;->a:Landroid/graphics/Typeface;
+-    sget-object v0, Lka/m0;->a:Landroid/graphics/Typeface;
 -
 -    .line 2
 -    .line 3
@@ -120,7 +120,7 @@ index fd13140..49d8f2a 100644
 -    .line 48
 -    .line 49
 -    :try_start_1
--    sget-boolean v3, Lia/y3;->r:Z
+-    sget-boolean v3, Lka/z3;->r:Z
 -
 -    .line 50
 -    .line 51
@@ -201,7 +201,7 @@ index fd13140..49d8f2a 100644
 -
 -    .line 87
 -    :cond_0
--    sget-boolean p0, Lia/y3;->r:Z
+-    sget-boolean p0, Lka/z3;->r:Z
 -
 -    .line 88
 -    .line 89
@@ -247,7 +247,7 @@ index fd13140..49d8f2a 100644
 -
 -    .line 106
 -    .line 107
--    invoke-static {v0, v1, p0}, Lab/b;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+-    invoke-static {v0, v1, p0}, Lcb/a;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 -    :try_end_2
 -    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_0
 -    .catch Ljava/lang/NoSuchMethodError; {:try_start_2 .. :try_end_2} :catch_0
@@ -293,20 +293,20 @@ index fd13140..49d8f2a 100644
 -    move-result-object p0
 -
 -    .line 129
--    invoke-static {v0, p0}, Lab/b;->j(Ljava/lang/String;Ljava/lang/String;)V
+-    invoke-static {v0, p0}, Lcb/a;->j(Ljava/lang/String;Ljava/lang/String;)V
 -
 -    .line 130
 -    .line 131
 -    .line 132
 -    :cond_1
 -    :goto_2
--    sput-object v2, Lia/o0;->a:Landroid/graphics/Typeface;
+-    sput-object v2, Lka/m0;->a:Landroid/graphics/Typeface;
 +    .locals 1
 
 -    .line 133
 -    .line 134
 -    :cond_2
--    sget-object p0, Lia/o0;->a:Landroid/graphics/Typeface;
+-    sget-object p0, Lka/m0;->a:Landroid/graphics/Typeface;
 +    sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
 -    .line 135

@@ -9,12 +9,12 @@ Signed-off-by: RobertGarciaa <chae0218@naver.com>
  1 file changed, 9 insertions(+)
 
 diff --git a/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali b/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali
-index 6916d9c..093c140 100644
+index 964a1f8..0f3380c 100644
 --- a/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali
 +++ b/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali
-@@ -162,6 +162,15 @@
+@@ -132,6 +132,15 @@
  
-     iget v7, v0, Lcom/oplus/aiunit/vision/xx0;->c:I
+     iget v7, v0, Lcom/oplus/aiunit/vision/ux0;->c:I
  
 +    # Preserve explicit export flags; default unflagged receivers to private.
 +    and-int/lit8 v0, v7, 0x6

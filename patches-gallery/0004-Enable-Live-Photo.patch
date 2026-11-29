@@ -5,16 +5,16 @@ Subject: [PATCH 4/4] Enable Live Photo
 
 Signed-off-by: RobertGarciaa <chae0218@naver.com>
 ---
- smali/com/oplus/aiunit/vision/fdb.smali | 43 +++++++++++++++++++++++++++++++++
+ smali/com/oplus/aiunit/vision/gxb.smali | 43 +++++++++++++++++++++++++++++++++
  1 file changed, 43 insertions(+)
 
-diff --git a/smali/com/oplus/aiunit/vision/fdb.smali b/smali/com/oplus/aiunit/vision/fdb.smali
-index 833008c..50678b4 100644
---- a/smali/com/oplus/aiunit/vision/fdb.smali
-+++ b/smali/com/oplus/aiunit/vision/fdb.smali
-@@ -126,6 +126,49 @@
+diff --git a/smali/com/oplus/aiunit/vision/gxb.smali b/smali/com/oplus/aiunit/vision/gxb.smali
+index d5762c6..3e5878b 100644
+--- a/smali/com/oplus/aiunit/vision/gxb.smali
++++ b/smali/com/oplus/aiunit/vision/gxb.smali
+@@ -100,6 +100,49 @@
  
-     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
  
 +    # Only override the existing Live Photo feature keys.
 +
@@ -59,7 +59,7 @@ index 833008c..50678b4 100644
 +
 +    :cond_stock_config
 +
-     sget-object v0, Lcom/oplus/aiunit/vision/flb;->a:Lcom/coloros/gallery3d/app/App;
+     sget-object v0, Lcom/oplus/aiunit/vision/a6c;->a:Lcom/coloros/gallery3d/app/App;
  
      const/4 v1, 0x0
 -- 
