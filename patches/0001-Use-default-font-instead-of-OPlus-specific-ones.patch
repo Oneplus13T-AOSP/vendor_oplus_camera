@@ -1,25 +1,25 @@
-From 52a5388addc8578c3248e04269204932bfd59afe Mon Sep 17 00:00:00 2001
+From f6904e7b49c8bac0a4d3da965eb83f29c200d6fc Mon Sep 17 00:00:00 2001
 From: RobertGarciaa <chae0218@naver.com>
 Date: Sat, 29 Aug 2026 23:03:13 +0900
-Subject: [PATCH 1/2] Use default font instead of OPlus specific ones
+Subject: [PATCH] Use default font instead of OPlus specific ones
 
 Signed-off-by: RobertGarciaa <chae0218@naver.com>
 ---
- smali/ka/z3.smali | 295 +-----------------------------------------------------
+ smali/ma/b4.smali | 295 +---------------------------------------------
  1 file changed, 3 insertions(+), 292 deletions(-)
 
-diff --git a/smali/ka/z3.smali b/smali/ka/z3.smali
-index 1cc1dfd..269ceee 100644
---- a/smali/ka/z3.smali
-+++ b/smali/ka/z3.smali
+diff --git a/smali/ma/b4.smali b/smali/ma/b4.smali
+index 107470e2..bfb4cb71 100644
+--- a/smali/ma/b4.smali
++++ b/smali/ma/b4.smali
 @@ -269,300 +269,11 @@
  .end method
-
+ 
  .method public static a(Landroid/content/Context;)Landroid/graphics/Typeface;
 -    .locals 6
 -
 -    .line 1
--    sget-object v0, Lka/m0;->a:Landroid/graphics/Typeface;
+-    sget-object v0, Lma/s0;->a:Landroid/graphics/Typeface;
 -
 -    .line 2
 -    .line 3
@@ -120,7 +120,7 @@ index 1cc1dfd..269ceee 100644
 -    .line 48
 -    .line 49
 -    :try_start_1
--    sget-boolean v3, Lka/z3;->r:Z
+-    sget-boolean v3, Lma/b4;->r:Z
 -
 -    .line 50
 -    .line 51
@@ -201,7 +201,7 @@ index 1cc1dfd..269ceee 100644
 -
 -    .line 87
 -    :cond_0
--    sget-boolean p0, Lka/z3;->r:Z
+-    sget-boolean p0, Lma/b4;->r:Z
 -
 -    .line 88
 -    .line 89
@@ -247,7 +247,7 @@ index 1cc1dfd..269ceee 100644
 -
 -    .line 106
 -    .line 107
--    invoke-static {v0, v1, p0}, Lcb/a;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+-    invoke-static {v0, v1, p0}, Leb/c;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 -    :try_end_2
 -    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_0
 -    .catch Ljava/lang/NoSuchMethodError; {:try_start_2 .. :try_end_2} :catch_0
@@ -293,28 +293,29 @@ index 1cc1dfd..269ceee 100644
 -    move-result-object p0
 -
 -    .line 129
--    invoke-static {v0, p0}, Lcb/a;->j(Ljava/lang/String;Ljava/lang/String;)V
+-    invoke-static {v0, p0}, Leb/c;->j(Ljava/lang/String;Ljava/lang/String;)V
 -
 -    .line 130
 -    .line 131
 -    .line 132
 -    :cond_1
 -    :goto_2
--    sput-object v2, Lka/m0;->a:Landroid/graphics/Typeface;
+-    sput-object v2, Lma/s0;->a:Landroid/graphics/Typeface;
 +    .locals 1
-
+ 
 -    .line 133
 -    .line 134
 -    :cond_2
--    sget-object p0, Lka/m0;->a:Landroid/graphics/Typeface;
+-    sget-object p0, Lma/s0;->a:Landroid/graphics/Typeface;
 +    sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
-
+ 
 -    .line 135
 -    .line 136
 -    return-object p0
 +    return-object v0
  .end method
-
+ 
  .method public static b()Landroid/graphics/Typeface;
 -- 
-2.55.0
+2.56.1
+
